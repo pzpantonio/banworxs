@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banworx</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="1.png" alt="Banworx Logo">
+            </a>
+            <div class="menu-toggle" id="menu-toggle">&#9776;</div> <!-- Hamburger Icon -->
+            <nav class="navigation" id="navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="FAQS.html">FAQs</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="home">
+        <div class="content">
+            <h1>Welcome to <span>Banworx</span></h1>
+            <p class="intro-text">
+                Welcome to Banworx, your ultimate destination for premium motorcycle accessories, spare parts, and expert repair services.
+            </p>
+            <a href="about.html" class="learn-more-btn">Learn More</a>
+            <h2 class="tagline">Ride with <span class="highlight">Confidence</span>, Perform with <span class="highlight">Power</span></h2>
+        </div>
+        <div class="product">
+            <div class="image-slider">
+              <button class="arrow left">&lt;</button> 
+              <img src="helmet1.jpg" alt="Motorcycle Helmet" id="helmet-image">
+              <button class="arrow right">&gt;</button> 
+            </div>
+          </div>
+    </section> 
+
+    <!-- Services Section -->
+<section class="services-section">
+  <div class="section-header">
+      <h2>Services</h2>
+      <a href="services.html" class="view-more">View More</a>
+  </div>
+  <div class="card-grid">
+      <div class="card">
+          <img src="repair2.JPG" alt="Service Image">
+          <h3>CVT Cleaning</h3>
+          <p>CVT cleaning is the process of removing dirt, dust, and old grease from the Continuously Variable Transmission (CVT) of a motorcycle or scooter. Over time, the CVT system can get dirty, which can cause poor performance, slow acceleration, or strange noises. Cleaning it helps the engine run smoother, improves fuel efficiency, and makes your ride feel faster and better.</p>
+      </div>
+      <div class="card">
+          <img src="repair3.JPG" alt="Service Image">
+          <h3>Change Engine Oil and Gear Oil</h3>
+          <p>Engine oil helps keep parts moving smoothly and stops them from overheating. Gear oil protects the gears in your transmission so they don’t wear out or get damaged. Over time, both oils get dirty and less effective. That’s why regular oil and gear oil changes help your motorcycle run better, shift smoother, and last longer.</p>
+      </div>
+      <div class="card">
+          <img src="repair1.JPG" alt="Service Image">
+          <h3>Change Brakepad or Brakeshoe</h3>
+          <p>Brake shoes and brake pads help your motorcycle stop safely. Over time, they wear down from all the stopping and slowing you do. If they get too thin, your bike won’t stop as quickly and it can be dangerous. Changing worn-out brake shoes or pads helps keep your brakes strong and your rides safe.</p>
+      </div>
+  </div>
+</section>
+
+<!-- Featured Products Section -->
+<section class="featured-products-section">
+  <div class="section-header">
+      <h2>Featured Products</h2>
+      <a href="gallery.html" class="view-more">View More</a>
+  </div>
+  <div class="card-grid">
+      <div class="card product-card">
+          <img src="trc.JPG" alt="Product Image">
+          <h3>TRC Racing Mags</h3>
+          <p>₱4900</p>
+      </div>
+      <div class="card product-card">
+          <img src="topbox.JPG" alt="Product Image">
+          <h3>Sec Alloy Top Box 45L Sec ABS</h3>
+          <p>₱2,400</p>
+      </div>
+      <div class="card product-card">
+          <img src="rcbshock.JPG" alt="Product Image">
+          <h3>RCB Shock 330mm</h3>
+          <p>₱1100</p>
+      </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-text">
+      <p><strong>Banworx Motorcycle Shop and Repair | All Rights Reserved</strong></p>
+      <p><strong>1243 Caimito Street, Bagbaguin, Valenzuela City</strong></p>
+    </div>
+    <div class="footer-logo">
+      <img src="2.png" alt="Banworx Logo">
+    </div>
+  </div>
+</footer>
+
+<script>
+    document.getElementById('menu-toggle').addEventListener('click', function () {
+        document.getElementById('navigation').classList.toggle('active');
+    });
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

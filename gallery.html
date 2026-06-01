@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery | Banworx</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+        <a href="#" class="logo">
+            <img src="1.png" alt="Banworx Logo">
+        </a>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div> <!-- Hamburger Icon -->
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="FAQS.html">FAQs</a>
+        </nav>
+    </div>
+</header>
+
+  <section class="gallery-section">
+    <div class="gallery-grid">
+      <!-- Product Item -->
+      <div class="gallery-item">
+        <img src="helmet1.jpg" alt="Product Image" />
+        <p><strong>Revive - Matte Blk/Gry/Wht</strong><br>₱3,500</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('Revive - Matte Blk/Gry/Wht', '₱3,500')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="helmet2.jpg" alt="Product Image" />
+        <p><strong>Revive - Gloss Wht/Blk/Gry</strong><br>₱3,500</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('Revive - Gloss Wht/Blk/Gry', '₱3,500')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="rcbshock.JPG" alt="Product Image" />
+        <p><strong>RCB Shock 330mm</strong><br>₱1100</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('RCB Shock 330mm', '₱1,100')">Order Now</a>
+      </div>
+
+      <!-- Add more items as needed -->
+      <div class="gallery-item">
+        <img src="topbox.JPG" alt="Product Image" />
+        <p><strong>Sec Alloy Top Box 45L Sec ABS</strong><br>₱2,400</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('Sec Alloy Top Box 45L Sec ABS', '₱2,400')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="helmet4.jpg" alt="Product Image" />
+        <p><strong>Revive - Matte Blk/Gry/Red</strong><br>₱3,500</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('Revive - Matte Blk/Gry/Red', '₱3,500')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="helmet.JPG" alt="Product Image" />
+        <p><strong>Evo Gt Pro Plain Color</strong><br>₱3,600</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('Evo Gt Pro Plain Color', '₱3,600')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="trc.JPG" alt="Product Image" />
+        <p><strong>TRC Racing Mags</strong><br>₱4,900</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('TRC Racing Mags', '₱4,900')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="shell.jpg" alt="Product Image" />
+        <p><strong>Shell Advance Ax7 Scooter 10W-40</strong><br>₱320</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('Shell Advance Ax7 Scooter 10W-40', '₱320')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="sidemirror.jpg" alt="Product Image" />
+        <p><strong>Street King V1 Side Mirror</strong><br>₱350</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('Street King V1 Side Mirror', '₱350')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="motul.jpg" alt="Product Image" />
+        <p><strong>Motul Scooter Oil 4T 10W-40</strong><br>₱270</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('Motul Scooter Oil 4T 10W-40', '₱270')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="rs8.jpg" alt="Product Image" />
+        <p><strong>RS8 Oil ECO Scooter Oil 10W-40</strong><br>₱200</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('RS8 Oil ECO Scooter Oil 10W-40', '₱200')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="piaa.jpg" alt="Product Image" />
+        <p><strong>PIAA Horn OTO Style</strong><br>₱320</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('PIAA Horn OTO Style', '₱320')">Order Now</a>
+      </div>
+
+      <div class="gallery-item">
+        <img src="gearoil.JPG" alt="Product Image" />
+        <p><strong>Yamahalube Gear Oil</strong><br>₱50</p>
+        <a href="#" class="order-btn" onclick="openOrderPopup('Yamahalube Gear Oil', '₱50')">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="popup-overlay" id="popup">
+    <div class="popup-content">
+      <h2 id="popup-title">Bag</h2>
+      <p><strong>Product:</strong> <span id="popup-product-name"></span></p>
+      <p><strong>Price:</strong> <span id="popup-product-price"></span></p>
+  
+      <form class="order-form">
+        <input type="text" placeholder="Name:" required>
+        <input type="text" placeholder="Contact Number:" required>
+        <input type="text" placeholder="Address:" required>
+        <input type="number" placeholder="Quantity:" required>
+        <textarea placeholder="Message:"></textarea>
+        <button type="submit">Checkout</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function openOrderPopup(productName, price) {
+      document.getElementById("popup-product-name").textContent = productName;
+      document.getElementById("popup-product-price").textContent = price;
+      document.getElementById("popup").style.display = "flex";
+    }
+  
+    // Optional: Close popup when clicking outside
+    document.getElementById("popup").addEventListener("click", function (e) {
+      if (e.target === this) {
+        this.style.display = "none";
+      }
+    });
+  </script>
+
+<script>
+  document.getElementById('menu-toggle').addEventListener('click', function () {
+      document.getElementById('navigation').classList.toggle('active');
+  });
+</script>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-text">
+        <p><strong>Banworx Motorcycle Shop and Repair | All Rights Reserved</strong></p>
+        <p><strong>1243 Caimito Street, Bagbaguin, Valenzuela City</strong></p>
+      </div>
+      <div class="footer-logo">
+        <img src="2.png" alt="Banworx Logo" />
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

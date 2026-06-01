@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Testimonials - Banworx</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+        <a href="#" class="logo">
+            <img src="1.png" alt="Banworx Logo">
+        </a>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div> <!-- Hamburger Icon -->
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="FAQS.html">FAQs</a>
+        </nav>
+    </div>
+</header>
+
+  <section class="testimonials-section">
+    <h2>FEEDBACK</h2>
+    <p>Thank you for choosing Banworx! We’d love to hear your feedback to serve you better.<br>Share your experience with us!</p>
+
+    <form class="feedback-form">
+      <label for="name">Name: (Optional)</label>
+      <input type="text" id="name" name="name" placeholder="Your name" />
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" placeholder="Write your testimonial here..."></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <script>
+    document.getElementById('menu-toggle').addEventListener('click', function () {
+        document.getElementById('navigation').classList.toggle('active');
+    });
+  </script>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-text">
+        <p><strong>Banworx Motorcycle Shop and Repair | All Rights Reserved</strong></p>
+        <p><strong>1243 Caimito Street, Bagbaguin, Valenzuela City</strong></p>
+      </div>
+      <div class="footer-logo">
+        <img src="2.png" alt="Banworx Logo" />
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
